@@ -28,6 +28,8 @@ My work bridges population genomics, ancient DNA analysis, and historical lingui
 * **Postdoctoral Fellow** | Uppsala University & SCAS *(2026 – Present)*
 * **Guest Lecturer** | Department of Applied Zoology, Mangalore University *(2022 – 2026)*
 * **Ph.D. in Zoology** | Mangalore University *(2019 – 2024)*
+* **Research Fellow** | Konkani Adhyayana Peeta, Mangalore University *(2018 – 2022)*
+* **Associate Research Scientist** | Eurofins Advinus Pvt. Ltd. *(2015 – 2018)*
 * **M.Sc. in Applied Zoology** | Mangalore University *(2013 – 2015)*
 * **B.Sc. in Microbiology, Chemistry & Zoology** | Mangalore University *(2010 – 2013)*
 
