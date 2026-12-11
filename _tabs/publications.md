@@ -16,6 +16,9 @@ order: 3
 ## All Publications & Preprints
 
 ### 2026
+* **Desai, S., Adhikary, V., Bhattacharyya, M., Tharu, M.K., Sharma, A., Sequeira, J.J., Pandey, R.K., Pandey, P., Shendre, S.S., Tayyeh, A.M., Lulu, S.S., Mustak, M.S., Petraglia, M., & Chaubey, G.** (2026). South Asian maternal lineage haplogroup R30 provides phylogenetic evidence of human dispersal across South Asia. *Mitochondrion*, 102234.
+* **Sequeira, J.J., Kumar, L., Van Driem, G., Thangaraj, K., & Mustak, M.S.** (2026). Complex maternal genetic landscape in the Koṅkaṇī population of India. *Heredity*, 1–11. *(First author)*
+* **Sharma, S., Chilukuri, R.V.E., Sharma, V., Dev, K., Pundir, A., Qazi, D., Tiwari, D., Mohammed, R., Ahmad, U., Sequeira, J.J., & Chaubey, G.** (2026). Applicability in forensics and population genetics: developmental validation of Ingenomics™ Y Profiler STR kit. *The Nucleus*, 1–12.
 * **Sharma, S., Chilukuri, R.V.E., Shetkar, R., Sequeira, J.J. et al.** (2026). Developmental validation of the Ingenomics™ AutoProfiler STR system: a 6-dye STR multiplex kit for forensic DNA applications. *Nucleus*, 69, 227–241. [DOI:10.1007/s13237-025-00540-7](https://doi.org/10.1007/s13237-025-00540-7)
 * **Sharma, S., Sahajpal, V., Sequeira, J.J. et al.** (2026). Forensic efficacy evaluation of the Microreader™ 28 A ID System in Indian subpopulation. *Nucleus*. [DOI:10.1007/s13237-026-00678-y](https://doi.org/10.1007/s13237-026-00678-y)
 * **van Driem, G., Sequeira, J.J., Krishna, S. et al.** (2026). Chronological frameworks for Indo-European languages: Insights from linguistics, archaeology and genomics. *European Journal of Human Genetics*. [DOI:10.1038/s41431-025-01998-4](https://doi.org/10.1038/s41431-025-01998-4)
